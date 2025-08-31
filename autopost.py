@@ -3,6 +3,7 @@
 import requests
 import json
 import sys
+import time
 from utils import log_success, log_failure, get_config_path, get_session_path
 
 # --- 設定ファイル読み込み ---
@@ -124,6 +125,6 @@ for idx, post_config in enumerate(posts, start=1):
     else:
         log_failure(f"{idx} 件目の投稿失敗！（Status: {response.status_code}）")
 
-print("\n✅ すべての投稿が完了しました！")
-input("終了します。ウィンドウを閉じてください。")
+print("\n✅ すべての投稿が完了しました！10秒後にスクリプトを終了します")
+time.sleep(10)
 sys.exit()
