@@ -1,15 +1,14 @@
 {
   "username": "hamikuma",
-  "password": "p@ssw0rd",
+  "password": "YOUR_PASSWORD_HERE",
   "group_id": "grp_1b5d4b66-e61a-4b6f-8daa-10095c909f60",
   "posts": [
     {
-      "title": "第145回 声と歌の雑談集会",
-      "text": "声と歌の雑談集会\n毎週日曜23˸00～です。\nグループインスタンス建てました～（⁄・ω・）⁄",
+      "title": "Voice & Singing Chat Meetup #145",
+      "text": "Voice & Singing Chat Meetup\nEvery Sunday from 23:00.\nThe group instance is up~ (⁄・ω・)⁄",
       "sendNotification": true,
       "visibility": "public",
       "role_names": ""
     }
   ]
 }
-
