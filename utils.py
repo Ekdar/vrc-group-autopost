@@ -2,16 +2,16 @@ import sys
 import os
 
 # ========================
-# ログ出力関数
+# Logging functions
 # ========================
 def log_success(message):
     print(f"✅ {message}")
 
-def log_failure(message="続行するには Enter を押してください。"):
+def log_failure(message="Press Enter to continue."):
     print(f"⚠ {message}")
 
 # ========================
-# config読み込み関数
+# Config file path
 # ========================
 def get_config_path(filename="config.json"):
     if getattr(sys, 'frozen', False):
@@ -21,7 +21,7 @@ def get_config_path(filename="config.json"):
     return os.path.join(base_path, filename)
 
 # ========================
-# session.json 読み込み関数
+# session.json file path
 # ========================
 def get_session_path(filename="session.json"):
     if getattr(sys, 'frozen', False):
